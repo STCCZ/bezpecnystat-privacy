@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zásady ochrany osobních údajů - Bezpečný stát</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background: white;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #1e40af;
+            margin-bottom: 10px;
+            font-size: 32px;
+        }
+
+        .updated {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #252423;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 24px;
+        }
+
+        h3 {
+            color: #252423;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+
+        p {
+            margin-bottom: 15px;
+        }
+
+        ul {
+            margin-left: 30px;
+            margin-bottom: 15px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .highlight {
+            background: #fff4ce;
+            padding: 16px;
+            border-left: 4px solid #ffaa44;
+            margin: 20px 0;
+        }
+
+        .highlight-blue {
+            background: #eff6ff;
+            padding: 16px;
+            border-left: 4px solid #3b82f6;
+            margin: 20px 0;
+        }
+
+        a {
+            color: #1e40af;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        hr {
+            margin: 40px 0;
+            border: none;
+            border-top: 1px solid #ddd;
+        }
+
+        .footer {
+            font-size: 14px;
+            color: #666;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔐 Zásady ochrany osobních údajů</h1>
+        <p class="updated">Poslední aktualizace: 28. února 2026</p>
+
+        <p>
+            Tento dokument popisuje zásady ochrany osobních údajů pro systém
+            <strong>Bezpečný stát</strong> (<a href="https://bezpecnystat.cz">bezpecnystat.cz</a>),
+            včetně webové aplikace a rozšíření pro prohlížeč Chrome/Edge.
+        </p>
+
+        <h2>1. Úvod</h2>
+        <p>
+            Bezpečný stát je systém pro rychlé vyhlašování a příjem bezpečnostních poplachů
+            ve školách. Ochrana vašich osobních údajů je pro nás prioritou.
+            Tento dokument popisuje, jaké údaje shromažďujeme, jak je používáme a jaká máte práva.
+        </p>
+
+        <h2>2. Správce osobních údajů</h2>
+        <p>
+            <strong>Správce:</strong> Bezpečný stát<br>
+            <strong>Email:</strong> <a href="mailto:info@bezpecnystat.cz">info@bezpecnystat.cz</a><br>
+            <strong>Web:</strong> <a href="https://bezpecnystat.cz">bezpecnystat.cz</a>
+        </p>
+
+        <h2>3. Jaké údaje shromažďujeme</h2>
+
+        <h3>3.1 Údaje při registraci školy a uživatelů</h3>
+        <ul>
+            <li><strong>Jméno a příjmení</strong> – pro identifikaci uživatele</li>
+            <li><strong>Email</strong> – pro přihlášení a komunikaci</li>
+            <li><strong>Telefonní číslo</strong> – pro SMS upozornění (volitelné)</li>
+            <li><strong>Role ve škole</strong> – pro správu oprávnění</li>
+        </ul>
+
+        <h3>3.2 Údaje při použití Microsoft 365 / Google přihlášení</h3>
+        <p>Pokud se přihlásíte pomocí externího účtu, získáváme pouze:</p>
+        <ul>
+            <li><strong>Email</strong> – z účtu poskytovatele</li>
+            <li><strong>Jméno</strong> – z profilu poskytovatele</li>
+        </ul>
+
+        <div class="highlight">
+            <strong>Důležité:</strong> Nepřistupujeme k vašim emailům, souborům ani jiným datům.
+            Používáme pouze základní profilové informace pro přihlášení.
+        </div>
+
+        <h3>3.3 Údaje v rozšíření pro prohlížeč (Chrome/Edge)</h3>
+        <div class="highlight-blue">
+            Rozšíření <strong>Bezpečný Stát – Monitor poplachů</strong> zpracovává:
+            <ul style="margin-top: 10px;">
+                <li><strong>Přístupový kód</strong> – šifrován algoritmem AES-256-GCM, uložen lokálně v prohlížeči (chrome.storage). Šifrovací klíč zůstává pouze na zařízení uživatele.</li>
+                <li><strong>Nastavení rozšíření</strong> – interval kontroly, preference notifikací. Uloženo v chrome.storage.sync.</li>
+                <li><strong>Stav poplachů</strong> – dočasně v paměti rozšíření, žádné trvalé ukládání.</li>
+            </ul>
+            <p style="margin-top: 10px; margin-bottom: 0;">
+                <strong>Rozšíření nesbírá:</strong> historii prohlížení, obsah stránek, osobní údaje,
+                analytická data ani žádné informace pro třetí strany.
+                Komunikuje výhradně se serverem <strong>bezpecnystat.cz</strong> přes HTTPS.
+            </p>
+        </div>
+
+        <h3>3.4 Technické údaje</h3>
+        <ul>
+            <li><strong>IP adresa</strong> – pro bezpečnost a logování</li>
+            <li><strong>Typ prohlížeče</strong> – pro kompatibilitu</li>
+            <li><strong>Čas přístupu</strong> – pro audit a bezpečnost</li>
+        </ul>
+
+        <h2>4. Jak údaje používáme</h2>
+
+        <h3>4.1 Hlavní účely</h3>
+        <ul>
+            <li><strong>Poskytování služby</strong> – odesílání nouzových upozornění</li>
+            <li><strong>Autentizace</strong> – ověření identity uživatele</li>
+            <li><strong>Komunikace</strong> – zasílání důležitých informací</li>
+            <li><strong>Bezpečnost</strong> – ochrana před zneužitím</li>
+        </ul>
+
+        <h3>4.2 Co NIKDY neděláme</h3>
+        <ul>
+            <li>❌ Neprodáváme vaše údaje třetím stranám</li>
+            <li>❌ Nepoužíváme údaje pro marketing ani reklamu</li>
+            <li>❌ Nesdílíme údaje bez vašeho souhlasu (kromě zákonných povinností)</li>
+            <li>❌ Nesledujeme vaše chování na internetu</li>
+        </ul>
+
+        <h2>5. Předávání údajů třetím stranám</h2>
+
+        <h3>5.1 SMS brána</h3>
+        <p>
+            Pro odesílání SMS používáme službu SMS brána.
+            Předáváme pouze telefonní čísla a text zprávy.
+        </p>
+
+        <h3>5.2 Microsoft 365 / Google</h3>
+        <p>
+            Při přihlášení přes Microsoft 365 nebo Google komunikujeme s jejich servery
+            podle jejich zásad ochrany osobních údajů.
+        </p>
+
+        <h3>5.3 Rozšíření pro prohlížeč</h3>
+        <p>
+            Rozšíření komunikuje <strong>výhradně</strong> se serverem bezpecnystat.cz.
+            Žádná data nejsou odesílána třetím stranám, reklamním sítím ani analytickým službám.
+        </p>
+
+        <h2>6. Jak dlouho údaje uchováváme</h2>
+        <ul>
+            <li><strong>Uživatelské účty:</strong> Po dobu používání služby + 1 rok po ukončení</li>
+            <li><strong>Logy systému:</strong> 90 dní</li>
+            <li><strong>Historie upozornění:</strong> 2 roky (pro audit)</li>
+            <li><strong>Data rozšíření:</strong> Pouze lokálně na zařízení uživatele, smazána odinstalací rozšíření</li>
+        </ul>
+
+        <h2>7. Vaše práva</h2>
+        <p>Podle GDPR máte právo na:</p>
+        <ul>
+            <li><strong>Přístup k údajům</strong> – vyžádat kopii vašich údajů</li>
+            <li><strong>Opravu údajů</strong> – opravit nesprávné údaje</li>
+            <li><strong>Výmaz údajů</strong> – požádat o smazání účtu</li>
+            <li><strong>Omezení zpracování</strong> – pozastavit zpracování</li>
+            <li><strong>Přenositelnost</strong> – získat údaje ve strojově čitelném formátu</li>
+            <li><strong>Námitku</strong> – vznést námitku proti zpracování</li>
+        </ul>
+
+        <p>
+            Pro uplatnění práv nás kontaktujte na:
+            <a href="mailto:info@bezpecnystat.cz">info@bezpecnystat.cz</a>
+        </p>
+
+        <h2>8. Zabezpečení údajů</h2>
+        <ul>
+            <li>✅ <strong>HTTPS šifrování</strong> – veškerá komunikace je šifrovaná</li>
+            <li>✅ <strong>Šifrování hesel</strong> – hesla jsou hashována (bcrypt)</li>
+            <li>✅ <strong>AES-256-GCM</strong> – přístupové kódy v rozšíření šifrovány</li>
+            <li>✅ <strong>Pravidelné zálohy</strong> – ochrana proti ztrátě dat</li>
+            <li>✅ <strong>Omezený přístup</strong> – pouze oprávněný personál</li>
+            <li>✅ <strong>Monitoring</strong> – sledování podezřelé aktivity</li>
+        </ul>
+
+        <h2>9. Cookies</h2>
+        <p>Používáme pouze nezbytné cookies pro:</p>
+        <ul>
+            <li><strong>Session cookies</strong> – udržení přihlášení</li>
+            <li><strong>Bezpečnostní cookies</strong> – ochrana před CSRF útoky</li>
+        </ul>
+        <p><strong>Nepoužíváme</strong> marketingové ani analytické cookies třetích stran.</p>
+
+        <h2>10. Děti</h2>
+        <p>
+            Aplikace je určena pro zaměstnance škol. Údaje o dětech (žácích)
+            shromažďujeme pouze v rozsahu nezbytném pro odesílání upozornění rodičům
+            a pouze se souhlasem školy.
+        </p>
+
+        <h2>11. Změny zásad</h2>
+        <p>
+            Tyto zásady můžeme aktualizovat. O významných změnách vás budeme informovat
+            emailem nebo oznámením v aplikaci.
+        </p>
+
+        <h2>12. Kontakt</h2>
+        <p>
+            Máte-li dotazy k ochraně osobních údajů:<br><br>
+            📧 <strong>Email:</strong> <a href="mailto:info@bezpecnystat.cz">info@bezpecnystat.cz</a><br>
+            🌐 <strong>Web:</strong> <a href="https://bezpecnystat.cz">bezpecnystat.cz</a>
+        </p>
+
+        <div class="highlight">
+            <strong>Dozorovým orgánem je:</strong><br>
+            Úřad pro ochranu osobních údajů<br>
+            Pplk. Sochora 27, 170 00 Praha 7<br>
+            Web: <a href="https://uoou.cz" target="_blank">uoou.cz</a>
+        </div>
+
+        <hr>
+
+        <p class="footer">
+            Bezpečný stát © 2026 |
+            <a href="https://bezpecnystat.cz">bezpecnystat.cz</a>
+        </p>
+    </div>
+</body>
+</html>
